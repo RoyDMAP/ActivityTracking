@@ -2,7 +2,7 @@
 //  ActivityTrackingApp.swift
 //  ActivityTracking
 //
-//  Created by Roy Dimapilis on 10/22/25.
+//  Main app entry point
 //
 
 import SwiftUI
